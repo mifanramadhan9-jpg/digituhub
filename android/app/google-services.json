@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "418263639146",
+    "project_id": "pusri-app",
+    "storage_bucket": "pusri-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:418263639146:android:9d286cd3586c715749d613",
+        "android_client_info": {
+          "package_name": "com.example.pusri_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEigRrE4MvqwbqzJ68q-UF4sfkJd3rP0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
